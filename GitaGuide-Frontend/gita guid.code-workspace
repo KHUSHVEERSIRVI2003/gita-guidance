@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"name": "MY AI FRIEND NODE MCU 8266",
+			"path": "../../../../PLATFORM IO PROJRCTS/MY AI FRIEND NODE MCU 8266"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "college project youth guiding system"
+	}
+}
